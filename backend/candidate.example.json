@@ -1,0 +1,30 @@
+{
+  "contact": {
+    "name": "Taylor Example",
+    "location": "Example City",
+    "email": "taylor@example.com",
+    "phone": "",
+    "linkedin": "",
+    "github": "",
+    "portfolio": ""
+  },
+  "target_role": "Software Engineer",
+  "summary_notes": "Software engineer with experience maintaining Python services.",
+  "skills": {
+    "languages": ["Python", "SQL"],
+    "tools": ["Git"]
+  },
+  "experience": [
+    {
+      "title": "Software Engineer",
+      "company": "Example Studio",
+      "dates": "2023 - Present",
+      "bullets": [
+        "Built an internal dashboard to monitor background processing jobs."
+      ]
+    }
+  ],
+  "education": [],
+  "projects": [],
+  "certifications": []
+}

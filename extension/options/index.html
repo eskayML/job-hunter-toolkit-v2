@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Job Hunter Toolkit Settings</title>
+<link rel="stylesheet" href="../shared/base.css">
+<link rel="stylesheet" href="settings.css">
+<body>
+  <h1>Job Hunter Toolkit Settings</h1>
+  <section aria-labelledby="backend-title">
+    <h2 id="backend-title">Résumé backend</h2>
+    <p class="notice">Use the same access token as the backend. Remote servers require HTTPS.</p>
+    <form id="backend-form">
+      <label>Backend URL <input id="backend-url" type="url" required></label>
+      <label>Access token <input id="backend-token" type="password" minlength="32" autocomplete="off"></label>
+      <div class="actions">
+        <button type="submit">Save &amp; grant access</button>
+        <button id="test-backend" type="button">Test backend</button>
+      </div>
+      <p id="backend-status" class="status" role="status"></p>
+    </form>
+  </section>
+  <section aria-labelledby="profile-title">
+    <h2 id="profile-title">Autofill profile</h2>
+    <p class="notice">Fields are stored locally in Chrome. Leave any field you want to complete yourself blank.</p>
+    <form id="profile-form">
+      <div id="profile-fields"></div>
+      <div class="actions"><button type="submit">Save profile</button></div>
+      <p id="profile-status" class="status" role="status"></p>
+    </form>
+  </section>
+  <script type="module" src="settings.js"></script>
+</body>
+</html>

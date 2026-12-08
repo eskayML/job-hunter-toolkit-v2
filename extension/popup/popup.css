@@ -1,0 +1,7 @@
+body { width: 24rem; max-width: calc(100vw - 2.5rem); }
+header { display: flex; justify-content: space-between; align-items: center; gap: .5rem; }
+ul { padding-left: 1.25rem; overflow-wrap: anywhere; }
+#queue li { margin: .45rem 0; }
+#queue button { margin-inline-start: .4rem; font-size: .8rem; min-height: 1.6rem; }
+#remaining, #queue, #history { max-height: 11rem; overflow-y: auto; }
+textarea { font: inherit; resize: vertical; }

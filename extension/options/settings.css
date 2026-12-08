@@ -1,0 +1,9 @@
+body { max-width: 44rem; }
+#backend-form { max-width: 30rem; }
+#backend-form label { margin-block: .5rem; }
+#profile-fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+  gap: .75rem;
+  margin-bottom: .85rem;
+}
